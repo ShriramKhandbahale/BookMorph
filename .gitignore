@@ -1,0 +1,29 @@
+# Unity ignores
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+.utmp/
+*.csproj
+*.sln
+*.slnx
+
+# Python ignores
+__pycache__/
+*.pyc
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.venv
+.env
+.DS_Store
+
+.vscode
+data/
+db/
+audio/
